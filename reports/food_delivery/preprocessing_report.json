@@ -1,0 +1,48 @@
+{
+    "project_name": "Food Delivery Tracker",
+    "records_processed": 30000,
+    "training_records": 24000,
+    "testing_records": 6000,
+    "train_test_ratio": 0.2,
+    "input_shape": [
+        30000,
+        10
+    ],
+    "train_shape": [
+        24000,
+        33
+    ],
+    "test_shape": [
+        6000,
+        33
+    ],
+    "missing_values_before": 1200,
+    "missing_values_after": 0,
+    "outliers_clipped": {
+        "order_amount": 0,
+        "delivery_time_minutes": 0,
+        "rating": 0
+    },
+    "scaling_parameters": {
+        "order_amount": {
+            "mean": 1044.281625,
+            "standard_deviation": 549.3683139713218
+        },
+        "delivery_time_minutes": {
+            "mean": 49.6345,
+            "standard_deviation": 23.154257918361367
+        },
+        "rating": {
+            "mean": 3.0164166666666667,
+            "standard_deviation": 1.4051620878231648
+        }
+    },
+    "encoded_feature_count": 30,
+    "processing_time_seconds": 0.2888527000322938,
+    "records_per_second": 103859.1641921505,
+    "pandas_version": "3.1.2",
+    "output_files": {
+        "train": "data/food_delivery/train.csv",
+        "test": "data/food_delivery/test.csv"
+    }
+}

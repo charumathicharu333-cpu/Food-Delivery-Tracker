@@ -1,14 +1,14 @@
 {
     "project": "Food Delivery Tracker",
-    "input_records": 25000,
-    "cleaned_records": 25000,
+    "input_records": 30000,
+    "cleaned_records": 30000,
     "duplicate_records_removed": 0,
-    "missing_values_before": 1000,
+    "missing_values_before": 1200,
     "missing_values_after": 0,
-    "execution_time_seconds": 0.117919,
-    "records_per_second": 212010.66,
-    "memory_before_mb": 91.07,
-    "memory_after_mb": 93.91,
-    "memory_change_mb": 2.84,
+    "execution_time_seconds": 0.106919,
+    "records_per_second": 280587.55,
+    "memory_before_mb": 92.38,
+    "memory_after_mb": 94.64,
+    "memory_change_mb": 2.26,
     "output_file": "E:\\Food-Delivery-Tracker\\data\\food_delivery\\cleaned_orders.csv"
 }

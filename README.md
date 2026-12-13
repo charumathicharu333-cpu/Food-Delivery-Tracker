@@ -1,5 +1,3 @@
-
-
 \# Food Delivery Tracker
 
 
@@ -213,4 +211,108 @@ Install dependencies:
 Day 17 - Food Delivery Tracker
 
 
+
+\## Day 18 – Pandas Data Pre-processing
+
+
+
+\### Objective
+
+Implemented a Pandas-based preprocessing pipeline for the Food Delivery Tracker, capable of handling 30,000 records.
+
+
+
+\### Features
+
+\- Generated and processed 30,000 records.
+
+\- Handled missing numerical and categorical values.
+
+\- Applied IQR-based outlier clipping.
+
+\- Performed One-Hot Encoding.
+
+\- Applied StandardScaler.
+
+\- Split data into training and testing datasets.
+
+\- Added input validation and edge-case tests.
+
+\- Generated a JSON performance report.
+
+
+
+\### Results
+
+
+
+| Metric | Result |
+
+|---|---:|
+
+| Total records | 30,000 |
+
+| Training records | 24,000 |
+
+| Testing records | 6,000 |
+
+| Missing values before | 1,200 |
+
+| Missing values after | 0 |
+
+| Encoded features | 30 |
+
+| Latest runtime | 0.288853 seconds |
+
+| Throughput | 103,859.16 records/second |
+
+| Day 18 tests | 15 passed |
+
+
+
+\### Generated Files
+
+\- `data/food\_delivery/train.csv`
+
+\- `data/food\_delivery/test.csv`
+
+\- `reports/food\_delivery/preprocessing\_report.json`
+
+\- `src/food\_delivery/day18\_preprocessing.py`
+
+\- `tests/food\_delivery/test\_preprocessing.py`
+
+\- `run\_preprocessing.bat`
+
+
+
+\### Documentation
+
+\- `docs/food\_delivery/preprocessing\_design.md`
+
+\- `docs/food\_delivery/preprocessing\_tradeoffs.md`
+
+
+
+\### Run the Pipeline
+
+
+
+```bash
+
+python -m src.food\_delivery.day18\_preprocessing
+
+```
+
+
+
+Or run:
+
+
+
+```bash
+
+run\_preprocessing.bat
+
+```
 

@@ -1,7 +1,7 @@
 
 {
     "project_name": "Food Delivery Tracker",
-    "target_records": 25000,
+    "target_records": 30000,
     "random_seed": 42,
     "missing_value_percentage": 2,
     "test_size": 0.2,

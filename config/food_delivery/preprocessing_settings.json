@@ -1,0 +1,28 @@
+
+{
+    "project_name": "Food Delivery Tracker",
+    "target_records": 30000,
+    "random_seed": 42,
+    "test_size": 0.2,
+    "input_file": "data/food_delivery/orders.csv",
+    "train_file": "data/food_delivery/train.csv",
+    "test_file": "data/food_delivery/test.csv",
+    "report_file": "reports/food_delivery/preprocessing_report.json",
+    "numeric_columns": [
+        "order_amount",
+        "delivery_time_minutes",
+        "rating"
+    ],
+    "categorical_columns": [
+        "restaurant",
+        "city",
+        "delivery_partner",
+        "order_status"
+    ],
+    "missing_value_strategy": "median_mode",
+    "outlier_strategy": "iqr_clip",
+    "encoding_strategy": "one_hot",
+    "scaling_strategy": "standard",
+    "outlier_iqr_multiplier": 1.5,
+    "currency": "INR"
+}

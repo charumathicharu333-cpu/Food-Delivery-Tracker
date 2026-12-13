@@ -15,9 +15,9 @@ ROOT = Path(__file__).resolve().parents[2]
 
 class TestFoodDeliveryTracker(unittest.TestCase):
 
-    def test_generate_25000_records(self):
+    def test_generate_30000_records(self):
         df = generate_data()
-        self.assertEqual(len(df), 25000)
+        self.assertEqual(len(df), 30000)
 
     def test_generated_columns(self):
         df = pd.read_csv(
@@ -40,10 +40,10 @@ class TestFoodDeliveryTracker(unittest.TestCase):
 
         self.assertEqual(report["missing_values_after"], 0)
 
-    def test_cleaned_data_has_25000_records(self):
+    def test_cleaned_data_has_30000_records(self):
         report = run_pipeline()
 
-        self.assertEqual(report["cleaned_records"], 25000)
+        self.assertEqual(report["cleaned_records"], 30000)
 
     def test_cleaned_file_exists(self):
         run_pipeline()
@@ -75,7 +75,7 @@ class TestFoodDeliveryTracker(unittest.TestCase):
         try:
             report = run_pipeline()
             self.assertEqual(report["duplicate_records_removed"], 1)
-            self.assertEqual(report["cleaned_records"], 25000)
+            self.assertEqual(report["cleaned_records"], 30000)
         finally:
             original.to_csv(input_path, index=False)
 
