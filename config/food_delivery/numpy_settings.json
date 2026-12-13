@@ -1,0 +1,19 @@
+
+{
+    "target_records": 25000,
+    "random_seed": 42,
+    "delivery_fee_rate": 0.05,
+    "minimum_delivery_fee": 20,
+    "maximum_delivery_fee": 100,
+    "delivery_time_limit_minutes": 60,
+    "rating_max": 5,
+    "matrix_weights": [0.5, 0.3, 0.2],
+    "matrix_transform": [
+        [1.0, 0.1, 0.0],
+        [0.0, 1.0, 0.2],
+        [0.1, 0.0, 1.0]
+    ],
+    "records_per_group": 5,
+    "output_report": "reports/food_delivery/numpy_report.json",
+    "currency": "INR"
+}
