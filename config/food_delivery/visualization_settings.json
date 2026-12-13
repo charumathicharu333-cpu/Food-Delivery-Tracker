@@ -1,0 +1,25 @@
+
+{
+    "project_name": "Food Delivery Tracker",
+    "input_file": "data/food_delivery/orders.csv",
+    "output_directory": "reports/food_delivery/visualizations",
+    "report_file": "reports/food_delivery/visualization_report.json",
+    "target_records": 30000,
+    "random_seed": 42,
+    "numeric_columns": [
+        "order_amount",
+        "delivery_time_minutes",
+        "rating"
+    ],
+    "scatter_x": "delivery_time_minutes",
+    "scatter_y": "order_amount",
+    "distribution_columns": [
+        "order_amount",
+        "delivery_time_minutes"
+    ],
+    "missing_value_strategy": "median",
+    "figure_dpi": 120,
+    "figure_width": 10,
+    "figure_height": 6,
+    "kde_enabled": true
+}

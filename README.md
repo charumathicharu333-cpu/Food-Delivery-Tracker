@@ -316,3 +316,45 @@ run\_preprocessing.bat
 
 ```
 
+
+## Day 18 - Task 2: Exploratory Data Visualizations
+
+### Objective
+Analyze the Food Delivery Tracker dataset using Python, Pandas, Matplotlib, and Seaborn.
+
+### Features
+- Processes 30,000 food delivery records.
+- Generates a scatter plot for delivery time and order amount.
+- Generates a correlation heatmap for numeric columns.
+- Generates distribution plots with histograms and KDE curves.
+- Handles missing numeric values using median imputation.
+- Saves visualization images and a JSON performance report.
+- Includes input validation and automated tests.
+
+### Output Files
+- `01_scatter_plot.png`
+- `02_correlation_heatmap.png`
+- `03_order_amount_distribution.png`
+- `04_delivery_time_minutes_distribution.png`
+- `visualization_report.json`
+
+### Performance Results
+- Records processed: 30,000
+- Charts generated: 4
+- Processing time: 4.227412 seconds
+- Processing speed: 7,096.54 records/second
+- Peak traced memory: 13.685 MB
+- DataFrame memory: 10.88 MB
+
+### Run the Project
+```bash
+run_day18_visualization.bat
+```
+
+### Run Tests
+```bash
+python -m pytest tests/food_delivery -v
+```
+
+### Test Results
+60 tests passed successfully.

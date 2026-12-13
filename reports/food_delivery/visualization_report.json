@@ -1,0 +1,58 @@
+{
+    "project": "Food Delivery Tracker",
+    "task": "Day 18 Task 2 - Exploratory Data Visualizations",
+    "status": "success",
+    "records_processed": 30000,
+    "target_records": 30000,
+    "original_records": 30000,
+    "numeric_columns": [
+        "order_amount",
+        "delivery_time_minutes",
+        "rating"
+    ],
+    "missing_value_report": {
+        "order_amount": {
+            "missing_values_found": 0,
+            "missing_values_filled": 0,
+            "strategy": "median"
+        },
+        "delivery_time_minutes": {
+            "missing_values_found": 600,
+            "missing_values_filled": 600,
+            "strategy": "median"
+        },
+        "rating": {
+            "missing_values_found": 600,
+            "missing_values_filled": 600,
+            "strategy": "median"
+        }
+    },
+    "charts_generated": 4,
+    "chart_files": [
+        "01_scatter_plot.png",
+        "02_correlation_heatmap.png",
+        "03_order_amount_distribution.png",
+        "04_delivery_time_minutes_distribution.png"
+    ],
+    "correlation_matrix": {
+        "order_amount": {
+            "order_amount": 1.0,
+            "delivery_time_minutes": 0.0012,
+            "rating": 0.006
+        },
+        "delivery_time_minutes": {
+            "order_amount": 0.0012,
+            "delivery_time_minutes": 1.0,
+            "rating": -0.0014
+        },
+        "rating": {
+            "order_amount": 0.006,
+            "delivery_time_minutes": -0.0014,
+            "rating": 1.0
+        }
+    },
+    "processing_time_seconds": 3.070802,
+    "records_per_second": 9769.44,
+    "peak_traced_memory_mb": 13.685,
+    "dataframe_memory_mb": 10.88
+}
