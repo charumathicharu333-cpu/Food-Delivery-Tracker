@@ -358,3 +358,83 @@ python -m pytest tests/food_delivery -v
 
 ### Test Results
 60 tests passed successfully.
+
+
+
+
+
+## Day 19 - Scikit-Learn Linear Regression
+
+### Objective
+Build a machine learning regression model to predict food delivery order amounts using Scikit-Learn.
+
+### Dataset
+- Total records: 35,000
+- Training records: 28,000
+- Testing records: 7,000
+- Target variable: `order_amount`
+- Numeric features: `delivery_time_minutes`, `rating`
+- Categorical features: `restaurant`, `city`, `delivery_partner`, `order_status`
+
+### Machine Learning Workflow
+1. Load cleaned food delivery data.
+2. Validate input data and required columns.
+3. Split data into training and testing sets (80:20).
+4. Impute missing numeric and categorical values.
+5. Scale numeric features using StandardScaler.
+6. Encode categorical features using OneHotEncoder.
+7. Train a Linear Regression model.
+8. Evaluate model performance.
+9. Save the trained model using Joblib.
+10. Generate a JSON performance report.
+
+### Model Evaluation
+
+| Metric | Result |
+|---|---:|
+| Mean Squared Error (MSE) | 301978.9338 |
+| Root Mean Squared Error (RMSE) | ₹549.5261 |
+| Mean Absolute Error (MAE) | ₹476.4615 |
+| R² Score | -0.0010 |
+
+**Note:** The R² score is approximately zero because the generated target variable has little relationship with the selected input features. The model currently has limited predictive power. This result is reported honestly without artificially changing the score.
+
+### Performance Benchmark
+
+| Metric | Result |
+|---|---:|
+| Model fitting time | 0.3820 seconds |
+| Prediction time | 0.0279 seconds |
+| Total execution time | 0.8838 seconds |
+| Processing throughput | 39,601 records/second |
+| Peak traced memory | 17.47 MB |
+
+### Generated Outputs
+- `models/food_delivery/linear_regression.joblib`
+- `reports/food_delivery/regression_report.json`
+- `data/food_delivery/cleaned_orders.csv`
+
+### Run Day 19
+
+Activate the project environment and execute:
+
+```cmd
+run_day19.bat
+```
+
+### Run Tests
+
+```cmd
+set PYTHONPATH=.
+pytest tests/food_delivery -v
+```
+
+**Test Result:** 68 passed.
+
+### Technologies
+- Python 3.11
+- Pandas
+- NumPy
+- Scikit-Learn
+- Joblib
+- Pytest

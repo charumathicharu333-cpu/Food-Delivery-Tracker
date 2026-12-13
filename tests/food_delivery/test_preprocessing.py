@@ -1,6 +1,9 @@
 
 """Tests for Day 18 Food Delivery Tracker preprocessing."""
 
+import json
+from pathlib import Path
+
 import numpy as np
 import pandas as pd
 import pytest
@@ -11,6 +14,9 @@ from src.food_delivery.day18_preprocessing import (
     split_data,
     preprocess,
 )
+
+
+ROOT = Path(__file__).resolve().parents[2]
 
 
 @pytest.fixture
@@ -57,7 +63,21 @@ def sample_data():
 
 def test_load_settings():
     config = load_settings()
-    assert config["target_records"] == 30000
+
+    settings_path = (
+        ROOT
+        / "config"
+        / "food_delivery"
+        / "preprocessing_settings.json"
+    )
+
+    with open(settings_path, encoding="utf-8") as file:
+        expected_settings = json.load(file)
+
+    assert config["target_records"] == expected_settings["target_records"]
+    assert config["target_records"] == 35000
+    assert config["test_size"] == 0.2
+    assert config["random_seed"] == 42
 
 
 def test_valid_data(sample_data, settings):
@@ -71,12 +91,14 @@ def test_empty_data_rejected(sample_data, settings):
 
 def test_missing_column_rejected(sample_data, settings):
     sample_data = sample_data.drop(columns=["rating"])
+
     with pytest.raises(ValueError, match="Missing required columns"):
         validate_data(sample_data, settings)
 
 
 def test_duplicate_order_id_rejected(sample_data, settings):
     sample_data.loc[1, "order_id"] = sample_data.loc[0, "order_id"]
+
     with pytest.raises(ValueError, match="unique"):
         validate_data(sample_data, settings)
 
@@ -84,24 +106,28 @@ def test_duplicate_order_id_rejected(sample_data, settings):
 def test_infinite_numeric_value_is_rejected(sample_data, settings):
     sample_data["order_amount"] = sample_data["order_amount"].astype(float)
     sample_data.loc[0, "order_amount"] = np.inf
+
     with pytest.raises(ValueError, match="infinite"):
         validate_data(sample_data, settings)
 
 
 def test_negative_order_amount_rejected(sample_data, settings):
     sample_data.loc[0, "order_amount"] = -10
+
     with pytest.raises(ValueError, match="negative"):
         validate_data(sample_data, settings)
 
 
 def test_invalid_rating_rejected(sample_data, settings):
     sample_data.loc[0, "rating"] = 6
+
     with pytest.raises(ValueError, match="rating"):
         validate_data(sample_data, settings)
 
 
 def test_split_data_sizes(sample_data):
     train, test = split_data(sample_data, 0.2, 42)
+
     assert len(train) == 8
     assert len(test) == 2
 

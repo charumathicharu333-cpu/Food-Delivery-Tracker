@@ -1,7 +1,7 @@
 
 {
     "project_name": "Food Delivery Tracker",
-    "target_records": 30000,
+    "target_records": 35000,
     "random_seed": 42,
     "test_size": 0.2,
     "input_file": "data/food_delivery/orders.csv",

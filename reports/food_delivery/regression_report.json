@@ -1,0 +1,52 @@
+{
+    "project": "Food Delivery Tracker",
+    "model": "Linear Regression",
+    "dataset": "E:\\Food-Delivery-Tracker\\data\\food_delivery\\cleaned_orders.csv",
+    "total_records": 35000,
+    "training_records": 28000,
+    "testing_records": 7000,
+    "target_column": "order_amount",
+    "currency": "INR",
+    "features": [
+        "delivery_time_minutes",
+        "rating",
+        "restaurant",
+        "city",
+        "delivery_partner",
+        "order_status"
+    ],
+    "numeric_features": [
+        "delivery_time_minutes",
+        "rating"
+    ],
+    "categorical_features": [
+        "restaurant",
+        "city",
+        "delivery_partner",
+        "order_status"
+    ],
+    "metrics": {
+        "mse": 301978.93375785433,
+        "rmse": 549.5260992508494,
+        "mae": 476.46150693371334,
+        "r2_score": -0.0009952258189123153
+    },
+    "performance": {
+        "fit_time_seconds": 0.3819502000005741,
+        "prediction_time_seconds": 0.027871399999639834,
+        "total_time_seconds": 0.8838159999995696,
+        "records_per_second": 39601.00292370476,
+        "peak_traced_memory_mb": 17.473804473876953
+    },
+    "settings": {
+        "test_size": 0.2,
+        "random_seed": 42
+    },
+    "tradeoffs": [
+        "Linear Regression is fast and easy to interpret.",
+        "One-hot encoding supports categorical features.",
+        "Imputation handles missing feature values.",
+        "Linear Regression may not capture complex non-linear patterns.",
+        "The target is independently generated in this dataset, so predictive performance may be limited."
+    ]
+}

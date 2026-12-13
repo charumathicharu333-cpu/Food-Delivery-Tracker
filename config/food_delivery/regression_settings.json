@@ -1,0 +1,22 @@
+
+{
+    "project_name": "Food Delivery Tracker",
+    "target_records": 35000,
+    "random_seed": 42,
+    "test_size": 0.2,
+    "input_file": "data/food_delivery/cleaned_orders.csv",
+    "report_file": "reports/food_delivery/regression_report.json",
+    "model_file": "models/food_delivery/linear_regression.joblib",
+    "target_column": "order_amount",
+    "numeric_features": [
+        "delivery_time_minutes",
+        "rating"
+    ],
+    "categorical_features": [
+        "restaurant",
+        "city",
+        "delivery_partner",
+        "order_status"
+    ],
+    "currency": "INR"
+}
