@@ -5,10 +5,10 @@
     "duplicate_records_removed": 0,
     "missing_values_before": 1400,
     "missing_values_after": 0,
-    "execution_time_seconds": 0.18714,
-    "records_per_second": 187025.96,
-    "memory_before_mb": 65.83,
-    "memory_after_mb": 75.94,
-    "memory_change_mb": 10.11,
+    "execution_time_seconds": 0.185786,
+    "records_per_second": 188388.39,
+    "memory_before_mb": 265.25,
+    "memory_after_mb": 265.22,
+    "memory_change_mb": -0.03,
     "output_file": "E:\\Food-Delivery-Tracker\\data\\food_delivery\\cleaned_orders.csv"
 }

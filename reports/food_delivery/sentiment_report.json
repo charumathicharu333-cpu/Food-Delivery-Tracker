@@ -68,10 +68,10 @@
         ]
     },
     "timings_seconds": {
-        "training_and_evaluation": 2.031286,
-        "total_pipeline": 2.604374
+        "training_and_evaluation": 1.601648,
+        "total_pipeline": 2.199259
     },
-    "records_per_second": 13438.93,
+    "records_per_second": 15914.45,
     "tfidf_features": 197,
     "model_file": "models/sentiment_model.joblib",
     "software": {
