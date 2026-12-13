@@ -1,0 +1,88 @@
+{
+    "project": "Food Delivery Tracker",
+    "task": "Day 19 Task 2 - Sentiment Classification",
+    "algorithm": "Linear Support Vector Machine",
+    "feature_extraction": "TF-IDF",
+    "data_type": "Synthetic review text",
+    "labels_derived_from": "Delivery ratings",
+    "real_customer_reviews": false,
+    "records_processed": 35000,
+    "training_records": 28000,
+    "testing_records": 7000,
+    "class_distribution": {
+        "positive": 13803,
+        "negative": 13664,
+        "neutral": 7533
+    },
+    "metrics": {
+        "accuracy": 1.0,
+        "classification_report": {
+            "negative": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1-score": 1.0,
+                "support": 2733.0
+            },
+            "neutral": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1-score": 1.0,
+                "support": 1507.0
+            },
+            "positive": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1-score": 1.0,
+                "support": 2760.0
+            },
+            "accuracy": 1.0,
+            "macro avg": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1-score": 1.0,
+                "support": 7000.0
+            },
+            "weighted avg": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1-score": 1.0,
+                "support": 7000.0
+            }
+        },
+        "confusion_matrix": [
+            [
+                2733,
+                0,
+                0
+            ],
+            [
+                0,
+                1507,
+                0
+            ],
+            [
+                0,
+                0,
+                2760
+            ]
+        ]
+    },
+    "timings_seconds": {
+        "training_and_evaluation": 2.031286,
+        "total_pipeline": 2.604374
+    },
+    "records_per_second": 13438.93,
+    "tfidf_features": 197,
+    "model_file": "models/sentiment_model.joblib",
+    "software": {
+        "scikit_learn": "1.9.1",
+        "pandas": "3.0.6",
+        "numpy": "2.5.3"
+    },
+    "trade_offs": [
+        "LinearSVC is efficient for sparse TF-IDF features.",
+        "Synthetic reviews do not represent real customer language.",
+        "Labels are derived from ratings and are not independently verified.",
+        "Real customer reviews are needed to measure real-world performance."
+    ]
+}

@@ -438,3 +438,99 @@ pytest tests/food_delivery -v
 - Scikit-Learn
 - Joblib
 - Pytest
+
+
+---
+
+# Day 19 - Task 2: Sentiment Classification
+
+## Overview
+
+Implemented a sentiment classification system for the
+Food Delivery Tracker using Machine Learning.
+
+The model uses:
+- TF-IDF for text feature extraction.
+- Linear Support Vector Machine (LinearSVC).
+- Three sentiment classes:
+  - Positive
+  - Neutral
+  - Negative
+
+## Dataset
+
+- Total records: 35,000
+- Training records: 28,000
+- Testing records: 7,000
+- Train/test split: 80:20
+- Random state: 42
+
+Note: Review text is synthetically generated from delivery
+information. Sentiment labels are derived from ratings.
+These are not real customer reviews.
+
+## Performance Results
+
+| Metric | Result |
+|---|---:|
+| Records processed | 35,000 |
+| Accuracy | 100% |
+| Training and evaluation time | 2.031286 seconds |
+| Total pipeline time | 2.604374 seconds |
+| Processing speed | 13,438.93 records/second |
+| Automated tests | 16 passed |
+
+The accuracy reflects the synthetic dataset design and
+does not represent real-world customer sentiment accuracy.
+
+## Technologies
+
+- Python
+- Pandas
+- NumPy
+- Scikit-learn
+- TF-IDF
+- LinearSVC
+- Joblib
+- Pytest
+
+## Generated Outputs
+
+- models/sentiment_model.joblib
+- reports/food_delivery/sentiment_report.json
+
+## Execution
+
+Run the complete workflow:
+
+```bash
+run_day19_task2.bat
+```
+
+Run tests separately:
+
+```bash
+python -m pytest tests/food_delivery/test_sentiment.py -v
+```
+
+## Design Decisions and Trade-offs
+
+1. LinearSVC was selected for efficient classification
+   with sparse TF-IDF features.
+2. TF-IDF converts text into numerical features.
+3. Configuration is maintained outside Python code.
+4. Stratified splitting maintains class proportions.
+5. Synthetic reviews provide reproducible testing.
+6. Real customer reviews are required for reliable
+   real-world performance evaluation.
+
+## Security and Reliability
+
+- Input column validation.
+- Rating range validation.
+- Duplicate order ID detection.
+- Missing-value checks.
+- Configuration validation.
+- Automated edge-case tests.
+- Model artifacts are generated locally.
+

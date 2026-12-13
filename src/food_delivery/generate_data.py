@@ -1,4 +1,7 @@
-
+# Security note:
+# Python random is used only for reproducible synthetic
+# dataset generation. It is not used for passwords,
+# tokens, authentication, or cryptographic operations.
 import json
 import random
 import time
