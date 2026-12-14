@@ -9,3 +9,6 @@ models/
 
 # Python environment files
 .env
+
+# Downloaded MNIST dataset
+data/mnist/

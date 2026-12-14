@@ -1,0 +1,33 @@
+
+{
+    "project": "Food Delivery Tracker - Day 20 MLP",
+    "dataset": {
+        "name": "MNIST",
+        "root": "data/mnist",
+        "download": true,
+        "training_records": 40000,
+        "validation_records": 8000,
+        "test_records": 10000
+    },
+    "model": {
+        "input_features": 784,
+        "hidden_layers": [128, 64],
+        "output_classes": 10,
+        "activation": "ReLU"
+    },
+    "training": {
+        "epochs": 5,
+        "batch_size": 128,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0001,
+        "seed": 42,
+        "num_workers": 0
+    },
+    "evaluation": {
+        "device": "auto"
+    },
+    "outputs": {
+        "model_path": "models/food_delivery/mnist_mlp.pth",
+        "report_path": "reports/food_delivery/mlp_report.json"
+    }
+}

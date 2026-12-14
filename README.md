@@ -317,6 +317,8 @@ run\_preprocessing.bat
 ```
 
 
+
+
 ## Day 18 - Task 2: Exploratory Data Visualizations
 
 ### Objective
@@ -534,3 +536,81 @@ python -m pytest tests/food_delivery/test_sentiment.py -v
 - Automated edge-case tests.
 - Model artifacts are generated locally.
 
+
+## Day 20 - PyTorch Multilayer Perceptron (MLP)
+
+### Project Overview
+Implemented a lightweight PyTorch Multilayer Perceptron (MLP) for handwritten digit classification using the MNIST dataset.
+
+The model demonstrates neural network training, validation, testing, performance measurement, and model persistence.
+
+### Dataset
+- Dataset: MNIST
+- Training records: 40,000
+- Validation records: 8,000
+- Test records: 10,000
+- Input dimensions: 28 × 28 pixels
+- Number of classes: 10 (digits 0–9)
+
+### Model Architecture
+- Input layer: 784 neurons
+- Hidden layer 1: 128 neurons
+- Hidden layer 2: 64 neurons
+- Output layer: 10 neurons
+- Activation: ReLU
+- Optimizer: Adam
+- Loss function: CrossEntropyLoss
+- Learning rate: 0.001
+- Batch size: 128
+- Epochs: 5
+- Total parameters: 109,386
+
+### Training Results
+
+| Epoch | Training Accuracy | Validation Accuracy |
+|---|---:|---:|
+| 1 | 86.39% | 92.25% |
+| 2 | 93.81% | 94.21% |
+| 3 | 95.36% | 95.17% |
+| 4 | 96.32% | 95.44% |
+| 5 | 97.06% | 96.35% |
+
+### Final Evaluation
+- Test accuracy: 96.57%
+- Test loss: 0.1151
+- Macro F1-score: 96.55%
+- Total runtime: 38.65 seconds
+- Training throughput: 5,407 records/second
+- Device: CPU
+
+### Testing
+- Total project tests: 97
+- Passed: 97
+- Failed: 0
+
+### Generated Artifacts
+- Model: `models/food_delivery/mnist_mlp.pth`
+- Evaluation report: `reports/food_delivery/mlp_report.json`
+- Configuration: `config/food_delivery/mlp_settings.json`
+
+### How to Run
+
+```bash
+python -m src.food_delivery.mlp
+```
+
+### How to Run Tests
+
+```bash
+python -m pytest -v
+```
+
+### Technical Notes
+- Model settings are stored in an external JSON configuration file.
+- Random seed is configured for reproducibility.
+- Training and evaluation use separate datasets.
+- The trained model is saved for later inference.
+- Evaluation includes precision, recall, F1-score, and confusion matrix.
+
+### Limitations
+This MLP is a digit-classification demonstration using MNIST. It is not a production food-delivery prediction model.
