@@ -24,7 +24,8 @@ jobs:
       - name: Install dependencies
         run: |
           python -m pip install --upgrade pip
-          python -m pip install pandas numpy psutil pytest joblib matplotlib scikit-learn seaborn torch torchvision
+          python -m pip install pandas numpy psutil pytest joblib matplotlib scikit-learn seaborn torch torchvision transformers sentencepiece
+
       - name: Run automated tests
         run: |
           python -m pytest tests/food_delivery -v

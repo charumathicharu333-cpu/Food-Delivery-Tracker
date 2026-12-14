@@ -12,3 +12,6 @@ models/
 
 # Downloaded MNIST dataset
 data/mnist/
+# Generated Food Delivery Transformer datasets
+data/food_delivery/orders_40000_clean.csv
+data/food_delivery/transformer_outputs.csv

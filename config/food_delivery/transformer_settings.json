@@ -1,0 +1,47 @@
+
+{
+  "project": "Food Delivery Tracker",
+  "task": "transformer_sequence_generation",
+  "model": {
+    "model_name": "google/flan-t5-small",
+    "pipeline_task": "text2text-generation",
+    "device": -1,
+    "cache_dir": "E:/huggingface-cache"
+  },
+  "data": {
+    "input_path": "data/food_delivery/orders.csv",
+    "prepared_input_path": "data/food_delivery/orders_40000_clean.csv",
+    "output_path": "data/food_delivery/transformer_outputs.csv",
+    "target_records": 40000,
+    "required_columns": [
+      "order_id",
+      "restaurant",
+      "city",
+      "delivery_time_minutes",
+      "order_status",
+      "rating"
+    ]
+  },
+  "preparation": {
+    "synthetic_records": 5000,
+    "random_seed": 42,
+    "mark_synthetic_records": true,
+    "fill_missing_with": "median"
+  },
+  "generation": {
+    "batch_size": 16,
+    "max_input_length": 128,
+    "max_new_tokens": 40,
+    "num_beams": 1,
+    "do_sample": false
+  },
+  "performance": {
+    "measure_execution_time": true,
+    "measure_records_per_second": true,
+    "process_all_records": true
+  },
+  "logging": {
+    "level": "INFO",
+    "report_path": "reports/food_delivery/transformer_report.json"
+  }
+}

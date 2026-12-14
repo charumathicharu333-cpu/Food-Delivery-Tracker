@@ -1,0 +1,9 @@
+{
+    "original_records": 35000,
+    "synthetic_records_added": 5000,
+    "total_records": 40000,
+    "missing_values_after_cleaning": 0,
+    "duplicate_order_ids": 0,
+    "synthetic_records_marked": 5000,
+    "output_file": "data\\food_delivery\\orders_40000_clean.csv"
+}

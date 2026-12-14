@@ -1,0 +1,13 @@
+{
+    "records_processed": 40000,
+    "original_records": 35000,
+    "synthetic_records": 5000,
+    "model_name": "google/flan-t5-small",
+    "model_load_seconds": 1.8286,
+    "generation_seconds": 4156.5144,
+    "total_seconds": 4158.343,
+    "records_per_second": 9.6234,
+    "batch_size": 16,
+    "device": -1,
+    "output_file": "data\\food_delivery\\transformer_outputs.csv"
+}
